@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IFM · Class 7 · The external constraint: the Trade and Finance models</title>
+<title>IFM · Class 7 · Capital flows and the exchange-rate regime: the Finance model</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
@@ -68,6 +68,7 @@ section.title{background:radial-gradient(circle at 85% 20%,#24365e 0,var(--navy)
 .vote{border-top:4px solid var(--gold)}
 .vote .ch{display:flex;gap:6px;flex-wrap:wrap;margin:.4em 0}
 .vote .ch span{font-size:.72em;border:1.5px solid var(--navy);border-radius:999px;padding:1px 10px;font-weight:600}
+.chart7{position:relative;height:390px}
 </style>
 </head>
 <body>
@@ -76,7 +77,7 @@ section.title{background:radial-gradient(circle at 85% 20%,#24365e 0,var(--navy)
 <section class="title" data-background-color="#14213d">
   <div class="kicker">KEDGE Business School · Master · 2026</div>
   <h1>International Financial Macroeconomics</h1>
-  <p style="font-size:1.1em;color:#d9dce4">Class 7 — The external constraint: prices, capital flows and the exchange-rate regime (Macroscope: the Trade model and the Finance model)</p>
+  <p style="font-size:1.1em;color:#d9dce4">Class 7 — Capital flows and the exchange-rate regime: the Finance model (Macroscope)</p>
   <p style="margin-top:1.4em;color:#fff">Thomas Lagoarde-Ségot &amp; Léo Malherbe</p>
   <div class="keys"><a href="https://leomalherbe.github.io/internationalfinancialmacro/" style="color:#d9dce4">← Course home</a> &nbsp;·&nbsp; <kbd>→</kbd> next &nbsp; <kbd>F</kbd> full screen &nbsp; <kbd>O</kbd> overview &nbsp; <kbd>S</kbd> speaker notes</div>
 </section>
@@ -84,161 +85,17 @@ section.title{background:radial-gradient(circle at 85% 20%,#24365e 0,var(--navy)
 <section>
   <div class="kicker">Today</div>
   <h2>Today’s roadmap</h2>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:1em">
-    <div class="card"><div class="big">A</div><h3 style="margin-top:.5em">What the game taught</h3><p class="small muted">Stimulus was cheap, the external constraint slow: why, in the model’s own terms</p></div>
-    <div class="card"><div class="big">B</div><h3 style="margin-top:.5em">Version 1 · Trade</h3><p class="small muted">Prices enter trade: competitiveness, internal devaluation, Hume’s mechanism inside a union</p></div>
-    <div class="card"><div class="big">C</div><h3 style="margin-top:.5em">Version 2 · Finance</h3><p class="small muted">Capital flows, a fixed or floating rate, the bond market’s verdict on your debt — the model you will play</p></div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:1em">
+    <div class="card"><div class="big">A</div><h3 style="margin-top:.5em">From Trade to Finance</h3><p class="small muted">What the Trade model left out: assets cross borders too</p></div>
+    <div class="card"><div class="big">B</div><h3 style="margin-top:.5em">Capital flows</h3><p class="small muted">Portfolio choice at home and abroad, and a balance of payments with a financial account</p></div>
+    <div class="card"><div class="big">C</div><h3 style="margin-top:.5em">Fixed or floating</h3><p class="small muted">Reserves or the exchange rate: who absorbs the shocks</p></div>
+    <div class="card"><div class="big">D</div><h3 style="margin-top:.5em">The bond market</h3><p class="small muted">A risk premium on public debt, the central bank’s backstop, the votes</p></div>
   </div>
-  <p class="small muted" style="margin-top:1.2em">Same union, same objective, same four fiscal levers. What changes is what your prices and your debt do to you.</p>
+  <p class="small muted" style="margin-top:1.2em">Same union, same objective, same four levers as in class 6. No options today: tariffs, inequality and leaving the union come in class 8.</p>
 </section>
 
 <section>
-  <div class="kicker">A · What the game taught</div>
-  <h2>Growth was easy. Why?</h2>
-  <div class="cols">
-    <div>
-      <ul class="small">
-        <li>Public demand +10 % bought <strong>+2.4 % of GDP</strong> and <strong>−1 point</strong> of unemployment at once, for −1.1 point on the budget and −0.7 on trade. In the objective function that is a <em>gain</em>.</li>
-        <li>Inflation moved by +0.7 point — and changed nothing afterwards: a thermometer, not a force.</li>
-        <li>The only brake was the common stock of reserves: three months of imports, drained slowly by each member’s leak. With everybody stimulating, several years before the alert.</li>
-        <li>Austerity never paid in R; it only paid in reserves — which belong to everyone.</li>
-      </ul>
-      <div class="keyidea" style="margin-top:8px"><span class="qtag">Diagnosis</span>
-        <p class="xs" style="margin:.2em 0">In class 6 the union was a closed economy with a leak. Nothing a country did to its <strong>prices</strong> ever came back to it.</p></div>
-    </div>
-    <div class="card">
-      <h3>What a real union does to a stimulating member</h3>
-      <ul class="small chk">
-        <li>Its prices rise faster than its partners’.</li>
-        <li>Its goods become more costly — inside the union <em>and</em> outside.</li>
-        <li>It exports less, imports more: the trade deficit widens year after year.</li>
-        <li>Without an exchange rate of its own, the only way back is to inflate <em>less</em> than the others: <strong>internal devaluation</strong>.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="kicker">B · Where we are going</div>
-  <h2>Macroscope now comes as two models, plus options</h2>
-  <table class="tbl">
-    <tr><th style="width:30%">Read left to right: Finance keeps everything in Trade</th><th>version 1 · Trade<small>first course in macroeconomics</small></th><th>version 2 · Finance<small>this course: international financial macroeconomics</small></th></tr>
-    <tr><td>What it adds</td><td>The class-6 union, <strong>plus relative prices in trade</strong>; fixed exchange rate, a common pool of reserves (three months of imports)</td><td>Capital flows and portfolio choice; a <strong>fixed or floating</strong> rate, year by year; a risk premium on public debt; a central bank that may or may not stand behind it</td></tr>
-    <tr><td>Shocks</td><td>World demand, household confidence, the share of spending on imports, a devaluation</td><td><span class="new">NEW</span>the exchange-rate regime, capital flows up to a sudden stop, the world interest rate, the central bank’s backstop</td></tr>
-    <tr><td>Your decisions</td><td>Public demand, social benefits, income tax, consumption tax · votes on the central bank’s rate and on a reserves crisis</td><td><span class="new">NEW</span>a third answer to a reserves crisis (float) · a vote on a currency crisis</td></tr>
-    <tr><td>What you learn</td><td>Multipliers and import leakages, twin deficits, the external constraint, competitiveness and internal devaluation</td><td>Interest rates, capital flows and the exchange rate; pegs, sudden stops, spreads</td></tr>
-  </table>
-  <p class="small muted" style="margin-top:.7em">Every equation, version by version: <a href="https://leomalherbe.github.io/macroscope/model.html">the model page</a>.</p>
-</section>
-
-<section>
-  <div class="kicker">B · Where we are going</div>
-  <h2>Options a class can switch on</h2>
-  <div class="cols" style="grid-template-columns:repeat(4,1fr);gap:16px">
-    <div class="card opt"><h3>Climate</h3><p class="on">Trade or Finance</p><p>World emissions and climate disasters as shocks; a carbon tax and green public investment as levers; emissions as a sixth term of R, weight zero until voters decide otherwise.</p></div>
-    <div class="card opt"><h3>Tariffs</h3><p class="on">Trade or Finance</p><p>A common external tariff voted by the members, and the rest of the world’s tariff on the union as a shock: what a tariff does to prices, trade, the budget and the partners.</p></div>
-    <div class="card opt"><h3>Modest and wealthy households</h3><p class="on">Trade or Finance</p><p>Two groups that differ in income, taxes, benefits and propensity to consume: who gains, who pays, and how the sharing feeds back on demand.</p></div>
-    <div class="card opt"><h3>Leaving the union</h3><p class="on">Finance only</p><p>A member leaves with its own currency and policy rate; the others choose their response. More policy space against the partners’ backlash.</p></div>
-  </div>
-  <p class="small muted" style="margin-top:1em">A class keeps its model and options from the first year to the last. Ours today: <strong>Finance</strong>, with every option but the climate.</p>
-</section>
-
-<section>
-  <div class="kicker">B · Version 1 · Trade</div>
-  <h2>The price level enters trade</h2>
-  <div class="cols c64" style="gap:22px">
-    <div>
-      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( P^{rel}_{i} = P^{rel}_{i,-1}\,\frac{1+\pi_i/100}{1+\pi^*/100} \)</div>
-      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( IMU_{ij} = (1-s_R)\,\mu\,Y_i\; s_{ij}\left(\frac{P^{rel}_{j,-1}}{P^{rel}_{i,-1}}\right)^{-0.7} \)</div>
-      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( IMR_i = s_R\,\mu\,Y_i\left(\frac{xr_{-1}}{P^{rel}_{i,-1}}\right)^{-0.7},\qquad XR_i = xR^*_i\,(1+world)\left(\frac{xr}{P^{rel}_{i,-1}}\right)^{0.7} \)</div>
-      <ul class="small" style="margin-top:.5em">
-        <li>\(P^{rel}\): your price level <strong>relative to the reference path</strong> — everybody, the rest of the world included, inflates at \(\pi^* = 2\) %; only the <em>excess</em> counts. At the reference, \(P^{rel} = 1\) everywhere and nothing moves.</li>
-        <li>Inflation is still the class-6 thermometer, without inertia; what is new is that its <strong>level accumulates</strong> and reallocates trade with a one-year lag.</li>
-        <li>Elasticities 0.7 inside and outside the union; every identity of class 6 still holds, and the reserves are the same three months of imports.</li>
-      </ul>
-    </div>
-    <div class="card" style="font-size:.64em">
-      <h3 style="font-size:1.2em">Notation</h3>
-      <p>\(IMU_{ij}\): imports of \(i\) from partner \(j\) (volume); \(s_{ij}\) its reference share</p>
-      <p>\(IMR_i\), \(XR_i\): imports from / exports to the rest of the world</p>
-      <p>\(xr\): the union’s fixed exchange rate; \(\pi^*\): reference inflation, 2 %</p>
-      <p class="muted">Everything else — households, firms, banks, government, central bank — is class 6, unchanged.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="kicker">B · Version 1 · Trade</div>
-  <h2>A lone stimulus now erodes — and leaves a deficit behind</h2>
-  <div class="cols c64">
-    <div style="height:420px"><canvas data-chart="erosion"></canvas></div>
-    <div class="card" style="font-size:.78em">
-      <h3>France, public demand +10 % for six years</h3>
-      <ul class="small chk">
-        <li>GDP gain: <strong>+2.4 %</strong> in year 1, <strong>+1.2 %</strong> in year 6 (class 6: it kept rising to +2.6 %).</li>
-        <li>Trade balance: −0.7 point in year 1, <strong>−1.4</strong> in year 6 (class 6: −0.7 throughout).</li>
-        <li>Price level: +0.5 % above the union after one year, <strong>+2.2 %</strong> after six.</li>
-        <li>Partners gain a little from France’s imports (+0.14 % of GDP for Germany) — and keep gaining (+0.22 %) as France loses competitiveness.</li>
-      </ul>
-      <p class="xs muted" style="margin-top:.5em">Stop the stimulus after three years: GDP falls <em>below</em> the reference (−0.8 %) because the prices do not come back by themselves.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="kicker">B · Version 1 · Trade</div>
-  <h2>What changes on your page — and in your strategy</h2>
-  <div class="cols">
-    <div>
-      <h3>On the page</h3>
-      <ul class="small chk">
-        <li>A new line in your results: <strong>price level vs the union</strong> — your competitiveness, in %.</li>
-        <li>Every result is split in three: <strong>your own policy</strong>, <strong>the other governments</strong>, <strong>the shocks</strong>. Your analysis has to use it.</li>
-        <li>A chart, <strong>« Your objective, year by year »</strong>; the board shows every country side by side.</li>
-        <li>The desk is in English or French, with a beginner’s guide on every lever and vote; the model page has every equation.</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>In your strategy</h3>
-      <ul class="small chk">
-        <li>A stimulus still pays in year 1 — and costs more every year after. Ask: <em>for how long?</em></li>
-        <li>Your inflation is now your competitiveness: the consumption-tax lever moves both.</li>
-        <li>Watch your partners’ prices: their inflation is your export market.</li>
-        <li>The crisis vote will come; decide beforehand what you want — and line up the votes at the council.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="kicker">B · Version 1 · Trade</div>
-  <h2>Reading the chart</h2>
-  <div class="cols c64">
-    <div class="card" style="padding:10px">
-      <svg viewBox="0 0 640 240" width="100%" style="display:block">
-        <line x1="44" x2="620" y1="26" y2="26" stroke="#e6e2d6"/><line x1="44" x2="620" y1="66" y2="66" stroke="#e6e2d6"/><line x1="44" x2="620" y1="106" y2="106" stroke="#5b6475" stroke-width="1.4"/><line x1="44" x2="620" y1="146" y2="146" stroke="#e6e2d6"/><line x1="44" x2="620" y1="186" y2="186" stroke="#e6e2d6"/>
-        <text x="38" y="30" font-size="11" text-anchor="end" fill="#5b6475">+0.5</text><text x="38" y="110" font-size="11" text-anchor="end" fill="#5b6475">0</text><text x="38" y="190" font-size="11" text-anchor="end" fill="#5b6475">−0.5</text>
-        <g><rect x="110" y="68" width="56" height="38" fill="#122ddb" stroke="#fff"/><rect x="110" y="52" width="56" height="16" fill="#7f8ff2" stroke="#fff"/><rect x="110" y="106" width="56" height="11" fill="#ff7a59" stroke="#fff"/><rect x="110" y="117" width="56" height="18" fill="#ffc2ad" stroke="#fff"/><rect x="110" y="135" width="56" height="11" fill="#cfd5ea" stroke="#fff"/></g>
-        <g><rect x="302" y="72" width="56" height="34" fill="#122ddb" stroke="#fff"/><rect x="302" y="58" width="56" height="14" fill="#7f8ff2" stroke="#fff"/><rect x="302" y="106" width="56" height="10" fill="#ff7a59" stroke="#fff"/><rect x="302" y="116" width="56" height="19" fill="#ffc2ad" stroke="#fff"/><rect x="302" y="135" width="56" height="15" fill="#cfd5ea" stroke="#fff"/></g>
-        <g><rect x="494" y="78" width="56" height="28" fill="#122ddb" stroke="#fff"/><rect x="494" y="66" width="56" height="12" fill="#7f8ff2" stroke="#fff"/><rect x="494" y="106" width="56" height="8" fill="#ff7a59" stroke="#fff"/><rect x="494" y="114" width="56" height="20" fill="#ffc2ad" stroke="#fff"/><rect x="494" y="134" width="56" height="22" fill="#cfd5ea" stroke="#fff"/></g>
-        <polyline fill="none" stroke="#0a1670" stroke-width="2.4" stroke-dasharray="6 4" points="44,106 138,102 330,108 522,116"/>
-        <circle cx="138" cy="102" r="4" fill="#0a1670" stroke="#fff"/><circle cx="330" cy="108" r="4" fill="#0a1670" stroke="#fff"/><circle cx="522" cy="116" r="4" fill="#0a1670" stroke="#fff"/>
-        <text x="138" y="206" font-size="11" text-anchor="middle" fill="#5b6475">year 1</text><text x="330" y="206" font-size="11" text-anchor="middle" fill="#5b6475">year 2</text><text x="522" y="206" font-size="11" text-anchor="middle" fill="#5b6475">year 3</text>
-        <g font-size="11" fill="#1b2437"><rect x="44" y="222" width="14" height="11" fill="#122ddb"/><text x="62" y="232">GDP</text><rect x="110" y="222" width="14" height="11" fill="#7f8ff2"/><text x="128" y="232">Unemployment</text><rect x="230" y="222" width="14" height="11" fill="#ff7a59"/><text x="248" y="232">Inflation</text><rect x="320" y="222" width="14" height="11" fill="#ffc2ad"/><text x="338" y="232">Public balance</text><rect x="440" y="222" width="14" height="11" fill="#cfd5ea"/><text x="458" y="232">Trade balance</text><line x1="560" x2="574" y1="228" y2="228" stroke="#0a1670" stroke-width="2.5" stroke-dasharray="5 3"/><text x="578" y="232">R</text></g>
-      </svg>
-    </div>
-    <div>
-      <ul class="small">
-        <li>Each bar is one year. Above zero: what <strong>helped</strong> your score (GDP up, unemployment down…); below zero: what <strong>hurt</strong> it. Each segment is weight × deviation, so the segments add up exactly to R.</li>
-        <li>The dashed line is R, year by year — the ranking sums it over the years.</li>
-        <li>Here: a stimulus. GDP and employment carry the score in year 1; the trade balance eats more of it each year, and R drifts below zero by year 3. That drift is the price channel.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="kicker">C · Version 2 · Finance</div>
+  <div class="kicker">A · From Trade to Finance</div>
   <h2>So far, nothing but goods crossed the union’s border</h2>
   <div class="cols">
     <div>
@@ -249,7 +106,7 @@ section.title{background:radial-gradient(circle at 85% 20%,#24365e 0,var(--navy)
       </ul>
     </div>
     <div class="card">
-      <h3>The Finance model — what is added to Trade</h3>
+      <h3>The Finance model: what it adds to Trade</h3>
       <ul class="small chk">
         <li>The rest of the world holds union government bills, <strong>15 % of the union’s GDP</strong>; union households hold foreign bills, <strong>about 7 % of their wealth</strong>.</li>
         <li>Both portfolios move with the <strong>interest-rate differential</strong> \(r - r_w\) (static exchange-rate expectations).</li>
@@ -261,7 +118,66 @@ section.title{background:radial-gradient(circle at 85% 20%,#24365e 0,var(--navy)
 </section>
 
 <section>
-  <div class="kicker">C · Version 2 · Finance</div>
+  <div class="kicker">B · Capital flows</div>
+  <h2>Two portfolios cross the border</h2>
+  <div class="cols c64" style="gap:22px">
+    <div>
+      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( \lambda_{F,i} = \lambda_{F0} + \lambda_{f1}\,(r_w - r - s_i), \qquad B_{f,i} = \lambda_{F,i}\,V_i / xr \)</div>
+      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( B^{\$}_w = B^{\$*}_w\,\big(1 + \chi_w\,(r - r_w) - \chi_s\,\bar{s}\big)\,(1 + flows) \)</div>
+      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( B_w = xr\cdot B^{\$}_w, \qquad B_i = B_{h,i} + B_{b,i} + B_{w,i} + B_{cb,i} \)</div>
+      <ul class="small" style="margin-top:.5em">
+        <li><strong>Union households</strong> hold foreign bills: more when the world rate beats the union’s, about <strong>7 % of their wealth</strong> at the reference.</li>
+        <li><strong>The rest of the world</strong> holds union bills, <strong>15 % of the union’s GDP</strong>: more when the union pays more, less when spreads rise or when it panics (\(flows &lt; 0\): a sudden stop).</li>
+        <li>Static expectations, as in Godley &amp; Lavoie’s chapter 12: investors compare today’s rates, not tomorrow’s exchange rate.</li>
+      </ul>
+    </div>
+    <div class="card" style="font-size:.64em">
+      <h3 style="font-size:1.2em">Notation</h3>
+      <p>\(\lambda_{F,i}\): share of households’ wealth \(V_i\) in foreign bills; \(B_{f,i}\): those bills, in world currency</p>
+      <p>\(B^{\$}_w\): the rest of the world’s holdings of union bills, in world currency; \(B_w\): their value in euros</p>
+      <p>\(r\), \(r_w\): union and world rates (3 % at the reference); \(s_i\): spread of member \(i\) (part D); \(\bar{s}\): the union’s average spread</p>
+      <p>\(xr\): price of the world currency in euros (up = depreciation of the euro)</p>
+      <p>\(\chi_w = 3\), \(\lambda_{f1} = 0.7\): how fast portfolios react</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">B · The balance of payments</div>
+  <h2>A current account, a financial account, and the reserves</h2>
+  <div class="cols c64" style="gap:22px">
+    <div>
+      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( CA' = \sum_i (XR_i - xr\,IMR_i) + r_{w,-1}\,xr\,B_{f,-1} - r_{-1}B_{w,-1} \)</div>
+      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( KA = \Delta B_w - xr\sum_i \Delta B_{f,i} \)</div>
+      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( CA' + KA = xr\cdot\Delta R \)</div>
+      <ul class="small" style="margin-top:.5em">
+        <li>The current account now includes <strong>primary income</strong>: the interest the union earns abroad minus what it pays on the bills foreigners hold.</li>
+        <li>The <strong>financial account</strong> records the net inflow of capital: foreigners buying union bills, minus union households buying foreign ones.</li>
+        <li>Whatever the two do not balance, the central bank’s <strong>reserves</strong> absorb — if the rate is fixed. Class 4’s balance of payments, now inside the model.</li>
+      </ul>
+    </div>
+    <div class="card" style="font-size:.64em">
+      <h3 style="font-size:1.2em">Notation</h3>
+      <p>\(CA'\): current account incl. primary income, in euros</p>
+      <p>\(XR_i\), \(IMR_i\): exports to / imports from the rest of the world; \(B_f = \sum_i B_{f,i}\)</p>
+      <p>\(KA\): financial account (net inflows)</p>
+      <p>\(R\): reserves, in world currency</p>
+      <p class="muted">A change of \(xr\) also revalues households’ foreign bills: a capital gain that goes to wealth, not to income.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <span class="qtag">Check</span>
+  <h2>The council votes a hike of 0.5 point; the exchange rate is fixed. What happens to the union’s reserves?</h2>
+  <div class="quiz" data-answer="1" data-fb="A higher union rate attracts foreign capital and keeps households’ savings at home: the financial account jumps and the reserves rise by about a quarter of their initial level, at once. The hike still cuts investment: union GDP −0.6 % the next year.">
+    <button>They fall: the union pays more interest abroad</button><button>They rise by about a quarter: capital flows in</button><button>Nothing: the rate only moves investment</button><button>They rise slowly, as imports fall</button>
+  </div>
+  <div class="fb"></div>
+</section>
+
+<section>
+  <div class="kicker">C · Fixed or floating</div>
   <h2>Fixed or floating: the same equation, a different unknown</h2>
   <div class="cols">
     <div class="card">
@@ -285,7 +201,48 @@ section.title{background:radial-gradient(circle at 85% 20%,#24365e 0,var(--navy)
 </section>
 
 <section>
-  <div class="kicker">C · Version 2 · Finance</div>
+  <div class="kicker">C · Fixed or floating</div>
+  <h2>Same shock, two regimes: world demand −10 %</h2>
+  <div class="cols c64">
+    <div class="chart7"><canvas data-chart="regimes"></canvas></div>
+    <div class="card" style="font-size:.78em">
+      <h3>Four years, no policy response</h3>
+      <ul class="small chk">
+        <li><strong>Fixed</strong>: the reserves pay — 69, 41, 16 % of their initial level, then exhausted in year 4. The alert, then the crisis vote, come in year 3.</li>
+        <li><strong>Floating</strong>: the reserves do not move; the euro depreciates, 4.5 % in year 1, 15 % by year 4.</li>
+        <li>GDP falls <em>more</em> in a float at first (J-curve), then less: −1.4 % against −1.8 % in year 4.</li>
+      </ul>
+      <p class="xs muted" style="margin-top:.5em">A float spares the reserves, not the recession: it trades a reserves crisis for imported inflation.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">C · Fixed or floating</div>
+  <h2>Capital can leave: sudden stops and the world rate</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Fixed exchange rate</h3>
+      <ul class="small chk">
+        <li><strong>Sudden stop</strong>: the rest of the world cuts its holdings of union bills. −5 % costs a fifth of the reserves; −20 % leaves 20 %, under the alert, at once.</li>
+        <li><strong>World rate +1 point</strong>: capital leaves for better yields; the reserves fall to <strong>49 %</strong> in a year.</li>
+        <li>A shock of the year only: if the flows come back, so do the reserves. A persistent stop must be repeated.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Floating exchange rate</h3>
+      <ul class="small chk">
+        <li><strong>Sudden stop −20 %</strong>: the euro depreciates by <strong>13 %</strong>, inflation <strong>+1.7 points</strong>, GDP −0.8 % — then exports respond and the trade balance improves the next year.</li>
+        <li><strong>World rate +1 point</strong>: depreciation of 7.6 %, inflation +1 point.</li>
+        <li>No reserves crisis — but a <strong>currency crisis</strong> vote when the euro loses more than 10 % in a year.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="small muted" style="margin-top:.7em">The administrator sets the regime year by year, with the other shocks: a class can start fixed and float later, or the reverse.</p>
+</section>
+
+<section>
+  <div class="kicker">D · The bond market</div>
   <h2>The bond market looks at your debt; the central bank decides whether to stand behind you</h2>
   <div class="cols c64" style="font-size:.94em">
     <div>
@@ -298,18 +255,17 @@ section.title{background:radial-gradient(circle at 85% 20%,#24365e 0,var(--navy)
       </ul>
     </div>
     <div class="card" style="font-size:.8em">
-      <h3>Three new administrator shocks</h3>
+      <h3>The backstop: on or off</h3>
       <ul class="small chk">
-        <li><strong>Sudden stop</strong>: the rest of the world cuts its holdings of union bills by x %. Fixed: −5 % costs a fifth of the reserves, −20 % puts them under the alert at once. Floating: −20 % → the currency drops 13 %, inflation +1.7 points, then the trade balance improves.</li>
-        <li><strong>World interest rate</strong>: capital leaves when \(r_w\) rises above the union’s rate.</li>
-        <li><strong>Backstop off</strong>: same French stimulus, spread <strong>1.3 points</strong> in year 8, public balance −3.2 — Greece 2010, Italy 2011.</li>
+        <li><strong>On</strong> (the default): the common central bank buys the bills of a member under pressure at the common rate; the spread stays contained.</li>
+        <li><strong>Off</strong> (an administrator shock): the member’s rate rises until households and banks absorb its bills. Same French stimulus: spread <strong>1.3 points</strong> in year 8, public balance <strong>−3.2</strong> — Greece 2010, Italy 2011.</li>
       </ul>
     </div>
   </div>
 </section>
 
 <section>
-  <div class="kicker">C · Version 2 · Finance</div>
+  <div class="kicker">D · The council</div>
   <h2>Three votes at the council</h2>
   <div class="cols c3">
     <div class="card vote">
@@ -321,17 +277,40 @@ section.title{background:radial-gradient(circle at 85% 20%,#24365e 0,var(--navy)
     <div class="card vote">
       <h3>A reserves crisis</h3>
       <div class="ch"><span>austerity</span><span>devaluation</span><span>float</span></div>
-      <p class="small">When the reserves ended the year under the alert, before the next decisions. The choices lie on a line; the <strong>median vote wins</strong>.</p>
-      <p class="xs muted">Austerity caps public demand and benefits at −5 %; devaluation 10 %; float only exists in Finance.</p>
+      <p class="small">Fixed regime, reserves under the alert at the end of the year: a vote before the next decisions. The <strong>median vote</strong> wins.</p>
+      <p class="xs muted">Austerity caps public demand and benefits at −5 %; devaluation 10 %; float: the euro floats from that year on.</p>
     </div>
     <div class="card vote">
       <h3>A currency crisis</h3>
-      <div class="ch"><span>defend</span><span>let it float</span></div>
-      <p class="small">Floating regime, depreciation of more than 10 % in a year. Defend = rate +1 point.</p>
-      <p class="xs muted">Spend output to save the currency, or let import prices do the adjusting.</p>
+      <div class="ch"><span>defend</span><span>peg</span><span>let it float</span></div>
+      <p class="small">Floating regime, depreciation of more than 10 % in a year. The <strong>median vote</strong> wins.</p>
+      <p class="xs muted">Defend: rate +1 point for the year. Peg: back to a fixed rate, at a parity voted with it. Or let import prices do the adjusting.</p>
     </div>
   </div>
-  <p class="small muted" style="margin-top:.9em">Votes are secret until the year is run. Pledges made at the council are recorded — and compared with the votes. The administrator may also hold an <strong>election</strong>: the weights of R change for a country or the whole union, from a given year.</p>
+  <p class="small muted" style="margin-top:.9em">Votes are secret until the year is run. Votes announced or called for on the forum are compared with the votes cast: words vs acts. The administrator may also hold an <strong>election</strong>: the weights of R change for a country or the whole union, from a given year.</p>
+</section>
+
+<section>
+  <div class="kicker">D · Your strategy</div>
+  <h2>What the Finance model changes in your strategy</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Your debt is watched</h3>
+      <ul class="small chk">
+        <li>Above 110 % of GDP, every year of deficit costs a spread — paid partly abroad.</li>
+        <li>Your spread makes foreign investors leave the whole union: your partners will say so on the forum.</li>
+        <li>Ask how long the backstop will last: the administrator decides.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Your rate vote has a second effect</h3>
+      <ul class="small chk">
+        <li>Fixed: a hike fills the common reserves, a cut empties them.</li>
+        <li>Floating: a hike appreciates the euro — less inflation, fewer exports; a cut does the reverse.</li>
+        <li>Decide beforehand what you will vote in a reserves or a currency crisis — and line up the votes: a vote call on the forum, a telegram to the hesitant.</li>
+      </ul>
+    </div>
+  </div>
 </section>
 
 <section>
@@ -339,23 +318,22 @@ section.title{background:radial-gradient(circle at 85% 20%,#24365e 0,var(--navy)
   <h2>How the session unfolds</h2>
   <div class="cols">
     <div>
-      <h3>A new union: version 2 · Finance</h3>
+      <h3>A new union: the Finance model</h3>
       <ul class="small chk">
-        <li>New class, new PINs; two to seven countries, one per team. The regime is the administrator’s first decision; each year’s shocks come in a communiqué.</li>
-        <li>Each decision comes with its justification: <em>what does this do to my prices, my debt and the union’s currency, and for how long do I plan to keep it?</em></li>
+        <li>New class, new PINs; two to seven countries, one per team.</li>
+        <li>The regime is the administrator’s first decision; each year’s shocks come in a communiqué — the regime may change on the way.</li>
+        <li>Each decision comes with its justification: <em>what does this do to my debt, to the union’s reserves or currency, and for how long do I plan to keep it?</em></li>
       </ul>
     </div>
     <div class="card">
-      <h3>Options on</h3>
+      <h3>No options today</h3>
       <ul class="small chk">
-        <li><strong>Tariffs</strong>: a common external tariff to vote, and the rest of the world may retaliate.</li>
-        <li><strong>Modest and wealthy households</strong>: who gains and who pays, for every lever.</li>
-        <li><strong>Leaving the union</strong>: any member may announce its exit; the others decide their response.</li>
-        <li class="muted">Climate: off.</li>
+        <li>The four fiscal levers and the three votes: nothing else.</li>
+        <li class="muted">Class 8: tariffs, modest and wealthy households, leaving the union.</li>
       </ul>
     </div>
   </div>
-  <p class="small muted" style="margin-top:1em">Reading: Godley &amp; Lavoie (2007), chapter 6, §6.9–6.11 (fixed exchange rates and the adjustment of prices) and chapter 12 (capital flows, fixed and flexible exchange rates); Lavoie (2015), <em>The Eurozone: similarities to and differences from Keynes’s plan</em>.</p>
+  <p class="small muted" style="margin-top:1em">Reading: Godley &amp; Lavoie (2007), chapter 12 (capital flows, fixed and flexible exchange rates); Lavoie (2015), <em>The Eurozone: similarities to and differences from Keynes’s plan</em>. Every equation: <a href="https://leomalherbe.github.io/macroscope/model">the model page</a>.</p>
 </section>
 
 </div></div>
@@ -364,7 +342,7 @@ section.title{background:radial-gradient(circle at 85% 20%,#24365e 0,var(--navy)
 <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/math/math.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
-<script>const C = {ink:'#1b2437',muted:'#5b6475',gold:'#c29d2c',navy:'#14213d',gain:'#1f8a70',loss:'#c8453b',blue:'#2f5d9e',line:'#e6e2d6',grey:'#b9bfca'};
+<script>const C = {ink:'#1b2437',muted:'#5b6475',gold:'#c29d2c',navy:'#14213d',gain:'#1f8a70',loss:'#c8453b',blue:'#2f5d9e',line:'#e6e2d6'};
 Chart.defaults.font.family='Inter, system-ui, sans-serif';
 Chart.defaults.font.size=14;
 Chart.defaults.color=C.muted;
@@ -372,22 +350,28 @@ Chart.defaults.plugins.legend.labels.boxWidth=14;
 const grid={color:'#ece9e0'};
 const charts={};
 
-
-/* ---------- engine magnitudes (OPEN-MU: class-6 model vs version 1 · Trade) ---------- */
-const YEARS=['year 1','year 2','year 3','year 4','year 5','year 6'];
-const ER={ gdpT:[2.39,2.10,1.84,1.62,1.42,1.24], gdp6:[2.39,2.44,2.48,2.52,2.56,2.60], tbT:[-0.68,-0.88,-1.05,-1.19,-1.32,-1.43], tb6:[-0.68,-0.69,-0.71,-0.72,-0.73,-0.74] };
+/* ---------- engine magnitudes (Macroscope, Finance model): world demand −10 % for four years, no policy response ---------- */
+const Y4=['year 1','year 2','year 3','year 4'];
+const RG={gdpFix:[-2.16,-2.03,-1.90,-1.78], gdpFlt:[-2.49,-2.05,-1.67,-1.36], depr:[4.54,8.51,11.96,14.96]};
+function ln(label,data,color,dash){return {label,data,borderColor:color,backgroundColor:color,borderDash:dash||[],tension:.25,borderWidth:2.6,pointRadius:3};}
 function build(k,el){
-  if(k==='erosion') return new Chart(el,{type:'line',data:{labels:YEARS,datasets:[
-    {label:'GDP, Trade (%)',data:ER.gdpT,borderColor:C.blue,backgroundColor:C.blue,tension:.25},
-    {label:'GDP, class 6 (%)',data:ER.gdp6,borderColor:C.blue,borderDash:[6,4],backgroundColor:C.blue,tension:.25},
-    {label:'Trade balance, Trade (pt GDP)',data:ER.tbT,borderColor:'#7a4fa3',backgroundColor:'#7a4fa3',tension:.25},
-    {label:'Trade balance, class 6 (pt GDP)',data:ER.tb6,borderColor:'#7a4fa3',borderDash:[6,4],backgroundColor:'#7a4fa3',tension:.25}
-  ]},options:{maintainAspectRatio:false,animation:{duration:400},plugins:{legend:{position:'top',align:'start'}},scales:{x:{grid:{display:false}},y:{grid,title:{display:true,text:'deviation from the reference path'}}}}});
+  if(k==='regimes') return new Chart(el,{type:'line',data:{labels:Y4,datasets:[
+    ln('Union GDP, fixed (%)',RG.gdpFix,C.navy),ln('Union GDP, floating (%)',RG.gdpFlt,C.navy,[6,4]),ln('Depreciation of the euro, floating (%)',RG.depr,C.gold,[6,4])]},
+    options:{maintainAspectRatio:false,animation:{duration:400},plugins:{legend:{position:'top',align:'start'}},scales:{x:{grid:{display:false}},y:{grid,title:{display:true,text:'deviation from the reference'}}}}});
 }
 function initCharts(slide){
   if(!slide) return;
   slide.querySelectorAll('canvas[data-chart]').forEach(cv=>{const k=cv.dataset.chart; if(charts[k]) return; charts[k]=build(k,cv);});
 }
+
+/* ---------- quizzes ---------- */
+document.querySelectorAll('.quiz').forEach(q=>{
+  const ans=+q.dataset.answer, fb=q.nextElementSibling;
+  q.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>{
+    q.querySelectorAll('button').forEach((bb,j)=>{bb.classList.remove('right','wrong'); if(j===ans) bb.classList.add('right'); else if(j===i) bb.classList.add('wrong');});
+    fb.textContent=(i===ans?'✓ Correct. ':'Not quite. ')+q.dataset.fb;
+  }));
+});
 
 /* ---------- Reveal ---------- */
 Reveal.initialize({hash:true,slideNumber:'c/t',progress:true,center:false,transition:'slide',backgroundTransition:'fade',width:1280,height:720,margin:0.04,

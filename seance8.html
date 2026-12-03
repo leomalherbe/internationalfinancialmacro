@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IFM · Class 8 · The options: tariffs, inequality and leaving the union</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+<style>
+:root{
+  --ink:#1b2437; --muted:#5b6475; --bg:#fbfaf6; --card:#ffffff; --line:#e6e2d6;
+  --gold:#c29d2c; --gold-soft:#f5ecd2; --navy:#14213d; --gain:#1f8a70; --gain-soft:#e1f3ec;
+  --loss:#c8453b; --loss-soft:#fbe6e3; --blue:#2f5d9e; --blue-soft:#e6eef9;
+}
+html,body{background:var(--bg);}
+.reveal{font-family:Inter,system-ui,sans-serif;color:var(--ink);font-size:29px;}
+.reveal .slides{text-align:left;}
+.reveal .slides section{height:100%;padding:28px 48px 40px;box-sizing:border-box;}
+.reveal h1,.reveal h2,.reveal h3{font-family:"Source Serif 4",Georgia,serif;color:var(--navy);text-transform:none;letter-spacing:-.01em;margin:0 0 .45em;}
+.reveal h1{font-size:2.3em;line-height:1.08}
+.reveal h2{font-size:1.55em;line-height:1.15}
+.reveal h3{font-size:1.05em;}
+.reveal p{margin:.35em 0;line-height:1.45}
+.reveal ul,.reveal ol{margin:.3em 0 .3em 1.1em;display:block}
+.reveal li{margin:.28em 0;line-height:1.38}
+.reveal a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.reveal strong{color:var(--navy)}
+.kicker{font-size:.62em;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.35em}
+.small{font-size:.78em}.xs{font-size:.64em}.muted{color:var(--muted)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.cols.c64{grid-template-columns:1.45fr 1fr}.cols.c3{grid-template-columns:1fr 1fr 1fr;gap:20px}
+.cols>*,.cols>div{min-width:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;box-shadow:0 1px 2px rgba(20,33,61,.04)}
+.card h3{margin-bottom:.3em}
+.pill{display:inline-block;padding:.12em .6em;border-radius:999px;font-size:.72em;font-weight:600;background:var(--gold-soft);color:#7a5f0e}
+.big{font-size:1.9em;font-weight:700;color:var(--navy);font-family:"Source Serif 4",serif;line-height:1}
+.formula{background:var(--card);border-left:4px solid var(--gold);border-radius:8px;padding:10px 18px;margin:.5em 0;font-size:1.02em}
+section.title{background:radial-gradient(circle at 85% 20%,#24365e 0,var(--navy) 60%);color:#fff}
+.reveal section.title h1{color:#fff;font-size:2.6em;margin-top:2.2em}
+.keys{font-size:.55em;color:rgba(255,255,255,.6);position:absolute;bottom:26px;left:48px}
+.keys kbd{border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:1px 6px;margin:0 2px}
+.quiz{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:.8em}
+.quiz button{font:inherit;font-size:.8em;text-align:left;padding:16px 20px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink);transition:all .25s}
+.quiz button:hover{border-color:var(--navy)}
+.quiz button.right{background:var(--gain-soft);border-color:var(--gain);color:var(--gain);font-weight:600}
+.quiz button.wrong{background:var(--loss-soft);border-color:var(--loss);color:var(--loss);opacity:.75}
+.fb{font-size:.7em;margin-top:.8em;min-height:1.6em;color:var(--muted)}
+.qtag{display:inline-block;background:var(--gold);color:#fff;border-radius:6px;padding:2px 10px;font-size:.6em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.6em}
+.chk li{list-style:none;position:relative;padding-left:1.3em}
+.chk li::before{content:"";position:absolute;left:0;top:.5em;width:.55em;height:.55em;border-radius:2px;background:var(--gold)}
+.reveal .progress{color:var(--gold);height:4px}
+.reveal .slide-number{background:transparent;color:var(--muted);font-family:Inter;font-size:13px}
+.reveal .controls{color:var(--gold)}
+.reveal .katex{font-size:1.05em}
+.keyidea{background:var(--blue-soft);border-radius:12px;padding:14px 20px}
+.eq{font-size:.86em}
+.tbl{width:100%;border-collapse:collapse;font-size:.62em;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.tbl th{background:var(--navy);color:#fff;font-weight:600;padding:7px 12px;text-align:left;vertical-align:bottom}
+.tbl th small{display:block;font-weight:400;opacity:.75;font-size:.85em}
+.tbl td{padding:6px 12px;border-top:1px solid var(--line);vertical-align:top}
+.tbl td:first-child{font-weight:600;color:var(--navy)}
+.tbl .new{display:inline-block;background:var(--gold);color:#fff;font-size:.78em;font-weight:700;border-radius:4px;padding:0 6px;margin-right:6px}
+.tbl .dot{color:var(--muted)}
+.opt{font-size:.66em}
+.opt h3{font-size:1.25em;margin-bottom:.15em}
+.opt .on{font-size:.85em;color:var(--muted);margin:0 0 .4em}
+.vote{border-top:4px solid var(--gold)}
+.vote .ch{display:flex;gap:6px;flex-wrap:wrap;margin:.4em 0}
+.vote .ch span{font-size:.72em;border:1.5px solid var(--navy);border-radius:999px;padding:1px 10px;font-weight:600}
+
+.tbl.num td{font-variant-numeric:tabular-nums}
+.chart8{position:relative;height:400px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:.6em}
+.steps>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.6em}
+.steps b{display:block;font-family:"Source Serif 4",serif;color:var(--navy);font-size:1.35em;margin-bottom:.2em}
+</style>
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<section class="title" data-background-color="#14213d">
+  <div class="kicker">KEDGE Business School · Master · 2026</div>
+  <h1>International Financial Macroeconomics</h1>
+  <p style="font-size:1.1em;color:#d9dce4">Class 8 — The options: tariffs, modest and wealthy households, leaving the union (Macroscope)</p>
+  <p style="margin-top:1.4em;color:#fff">Thomas Lagoarde-Ségot &amp; Léo Malherbe</p>
+  <div class="keys"><a href="https://leomalherbe.github.io/internationalfinancialmacro/" style="color:#d9dce4">← Course home</a> &nbsp;·&nbsp; <kbd>→</kbd> next &nbsp; <kbd>F</kbd> full screen &nbsp; <kbd>O</kbd> overview &nbsp; <kbd>S</kbd> speaker notes</div>
+</section>
+
+<section>
+  <div class="kicker">Today</div>
+  <h2>Today’s roadmap</h2>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:1em">
+    <div class="card"><div class="big">A</div><h3 style="margin-top:.5em">Tariffs</h3><p class="small muted">A common external tariff voted by the members, and the rest of the world’s answer</p></div>
+    <div class="card"><div class="big">B</div><h3 style="margin-top:.5em">Modest and wealthy households</h3><p class="small muted">Who receives, who pays, who spends: distribution feeds back on demand</p></div>
+    <div class="card"><div class="big">C</div><h3 style="margin-top:.5em">Leaving the union</h3><p class="small muted">A currency and a rate of one’s own, against reserves, TARGET and the partners’ response</p></div>
+  </div>
+  <p class="small muted" style="margin-top:1.2em">Same Finance model as in class 7, same objective, same council: the forum and the telegrams. Each option is a block of equations switched on for the class; the climate option stays off.</p>
+</section>
+
+<section>
+  <div class="kicker">Where we are</div>
+  <h2>Two models, and options that plug into them</h2>
+  <table class="tbl">
+    <tr><th style="width:26%">Option</th><th style="width:20%">Available in</th><th>What it adds</th><th style="width:24%">Your new decisions</th></tr>
+    <tr><td>Tariffs</td><td>Trade or Finance</td><td>A common external tariff on imports from the rest of the world; the rest of the world’s tariff on the union’s exports</td><td>A vote on the tariff, every year</td></tr>
+    <tr><td>Modest and wealthy households</td><td>Trade or Finance</td><td>Two halves of the population with different incomes, taxes, benefits and propensities to consume; inequality as a dimension of R</td><td>None: the same four levers, with new consequences</td></tr>
+    <tr><td>Leaving the union</td><td>Finance only</td><td>A member may leave: its own currency, central bank and policy rate; the others may retaliate</td><td>Leave or stay; after the exit, a rate, a regime, a parity</td></tr>
+    <tr><td class="muted">Climate</td><td class="muted">Trade or Finance</td><td class="muted">Emissions, damages, carbon tax and green investment</td><td class="muted">Not today</td></tr>
+  </table>
+  <p class="small muted" style="margin-top:.7em">Every equation and every magnitude below: <a href="https://leomalherbe.github.io/macroscope/model">the model page</a>. All numbers are the engine’s: France, deviations from the reference path.</p>
+</section>
+
+<!-- ============ A · TARIFFS ============ -->
+<section>
+  <div class="kicker">A · Tariffs</div>
+  <h2>A customs union has one external tariff</h2>
+  <div class="cols c64" style="gap:22px">
+    <div>
+      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( IMR_i^{cet} = IMR_i\,(1+cet)^{-\varepsilon} \)</div>
+      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( T^{cet}_i = cet\cdot xr\cdot IMR_i^{cet}, \qquad C_i = (1-\tau c_i)\,CE_i - T^{cet}_i \)</div>
+      <div class="formula eq" style="font-size:.82em;margin:.18em 0;padding:5px 16px">\( XR_i^{wt} = XR_i\,(1+wt)^{-\eta} \)</div>
+      <ul class="small" style="margin-top:.5em">
+        <li>Imports from the rest of the world fall with the tariff, <strong>the same year</strong>; trade inside the union is untouched.</li>
+        <li>The revenue goes to the importing government — and is <strong>paid by its own households</strong>, out of their consumption spending.</li>
+        <li>The tariff is voted every year: 0, 5, 10 or 20 %. The outcome is the <strong>median</strong> vote; with no vote, the level stays.</li>
+        <li>The rest of the world may answer with its own tariff \(wt\) on the union’s exports: an administrator shock.</li>
+      </ul>
+    </div>
+    <div class="card" style="font-size:.64em">
+      <h3 style="font-size:1.2em">Notation</h3>
+      <p>\(cet\): common external tariff, voted</p>
+      <p>\(IMR_i\), \(XR_i\): imports from / exports to the rest of the world</p>
+      <p>\(T^{cet}_i\): tariff revenue of member \(i\)</p>
+      <p>\(wt\): the rest of the world’s tariff on the union’s exports (shock)</p>
+      <p>\(\varepsilon = \eta = 0.7\): trade elasticities, as in class 6</p>
+      <p class="muted">Why the median? It is the only level that no majority wants to move up or down.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <span class="qtag">Check</span>
+  <h2>The union votes a common external tariff of 10 %. In year 1, what happens to French GDP?</h2>
+  <div class="quiz" data-answer="2" data-fb="GDP falls by 0.6 %. Imports from the rest of the world fall by only 7 % (elasticity 0.7), while households pay the tariff — about 1.4 % of GDP — out of their consumption. The trade balance (+1.1 pt) and the budget (+1.2 pt) improve.">
+    <button>It rises: imports are replaced by home production</button><button>Nothing: the tariff only moves prices</button><button>It falls: households pay the tariff</button><button>It depends on the exchange-rate regime only</button>
+  </div>
+  <div class="fb"></div>
+</section>
+
+<section>
+  <div class="kicker">A · Tariffs</div>
+  <h2>A tax on your own consumers — and an invitation to retaliate</h2>
+  <div class="cols c64">
+    <div class="chart8"><canvas data-chart="cet"></canvas></div>
+    <div class="card" style="font-size:.78em">
+      <h3>Common external tariff 10 %, four years</h3>
+      <ul class="small chk">
+        <li>GDP <strong>−0.6 %</strong>, public balance <strong>+1.2 pt</strong>, trade balance <strong>+1.1 pt</strong> each year.</li>
+        <li>Fixed rate: the union’s reserves rise to <strong>128 %</strong> of their initial level in year 1, 218 % in year 4.</li>
+        <li>If the rest of the world answers with 10 % on the union’s exports: the trade gain almost vanishes (+0.3 pt) and GDP falls by <strong>2 %</strong>.</li>
+      </ul>
+      <p class="xs muted" style="margin-top:.5em">The tariff is a recession you buy with a better budget and better reserves — as long as nobody answers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ B · HOUSEHOLDS ============ -->
+<section>
+  <div class="kicker">B · Modest and wealthy households</div>
+  <h2>Two halves of the population</h2>
+  <div class="cols c64" style="gap:22px">
+    <div>
+      <div class="formula eq" style="font-size:.8em;margin:.18em 0;padding:5px 16px">\( YD_P = w_P\,YF + TR \)</div>
+      <div class="formula eq" style="font-size:.8em;margin:.18em 0;padding:5px 16px">\( YD_R = (1-w_P)\,YF + r_{-1}(B_{h,-1}+M_{-1}) - T_{inc} \)</div>
+      <div class="formula eq" style="font-size:.8em;margin:.18em 0;padding:5px 16px">\( CE_P = 0.90\cdot YD_P + \alpha_2 V_{P,-1} \)</div>
+      <div class="formula eq" style="font-size:.8em;margin:.18em 0;padding:5px 16px">\( CE_R = 0.60\cdot YD_R + \alpha_{2R} V_{R,-1} \)</div>
+      <div class="formula eq" style="font-size:.8em;margin:.18em 0;padding:5px 16px">\( ineq = 100\cdot\frac{YD_R}{YD_P + YD_R} - 54.8 \)</div>
+      <ul class="small" style="margin-top:.5em">
+        <li>The <strong>modest half</strong> earns 35 % of the wages and receives <strong>all the benefits</strong>; it pays no income tax and holds its wealth as cash.</li>
+        <li>The <strong>wealthy half</strong> earns the rest of the wages, the profits and <strong>all the interest</strong>; it pays <strong>all the income tax</strong> and holds the financial portfolio.</li>
+        <li>Same reference path as with one household sector: only the responses differ.</li>
+      </ul>
+    </div>
+    <div class="card" style="font-size:.64em">
+      <h3 style="font-size:1.2em">Notation</h3>
+      <p>\(P\), \(R\): modest and wealthy halves</p>
+      <p>\(YF\): income distributed by firms (wages and profits)</p>
+      <p>\(w_P = 0.35 \times 0.65\): the modest half’s share of it</p>
+      <p>\(TR\): benefits ; \(T_{inc}\): income tax</p>
+      <p>\(ineq\): the wealthy half’s share of disposable income, in points above the reference (54.8 %)</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">B · Modest and wealthy households</div>
+  <h2>Who receives the euro decides how much of it is spent</h2>
+  <div class="cols c64">
+    <div class="chart8"><canvas data-chart="hh"></canvas></div>
+    <div class="card" style="font-size:.78em">
+      <h3>France alone, a measure costing 1 % of GDP</h3>
+      <ul class="small chk">
+        <li><strong>Benefits</strong>: GDP +0.95 % in year 1, inequality <strong>−0.6 pt</strong>. The modest half spends 90 % of it.</li>
+        <li><strong>Income-tax cut</strong>: GDP +0.64 %, inequality <strong>+0.65 pt</strong>. The wealthy half saves 40 % of it.</li>
+        <li><strong>Public demand</strong>: GDP +1.17 %, inequality +0.1 pt: wages and profits rise, benefits do not.</li>
+        <li>With one household sector, benefits and a tax cut had the same effect (+0.8 %).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">B · Modest and wealthy households</div>
+  <h2>Redistribution is a demand policy</h2>
+  <div class="cols">
+    <div>
+      <ul class="small">
+        <li><strong>Benefits paid for by the income tax</strong>, with no deficit: GDP <strong>+0.32 %</strong>, public balance +0.14 pt, inequality <strong>−1.3 pt</strong>. A balanced budget that still stimulates: the euro moves from a half that saves to a half that spends.</li>
+        <li><strong>A union rate kept 1 pt higher</strong>: inequality +0.3 pt from the second year. The interest goes to the wealthy half — monetary policy is not distributionally neutral.</li>
+        <li>Inequality now counts in R, negatively — but with a weight of <strong>0</strong> until an election (preset « Equality ») or the administrator gives it one.</li>
+      </ul>
+    </div>
+    <div class="keyidea">
+      <span class="qtag">Key idea</span>
+      <p class="small" style="margin:.2em 0">In a Keynesian model, the <strong>distribution</strong> of income is part of the multiplier. The same deficit buys more or less GDP depending on who gets it, and the same tightening hits each half differently.</p>
+      <p class="xs muted" style="margin-top:.6em">In the game: read the new line of your results — inequality — before choosing between benefits and taxes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ C · LEAVING ============ -->
+<section>
+  <div class="kicker">C · Leaving the union</div>
+  <h2>How an exit works in the game</h2>
+  <div class="steps">
+    <div><b>Year N</b>The team announces its exit with its decisions. Secret until the year is run. Irreversible.</div>
+    <div><b>1 January N+1</b>A new currency, a national central bank. Every stock converted 1 for 1, all public debt included.</div>
+    <div><b>Start of N+1</b>The remaining members hold a council on retaliation, before any decision.</div>
+    <div><b>From N+1</b>Its own policy rate (±2 pt), a floating or pegged currency, no vote at the union’s council.</div>
+  </div>
+  <div class="cols" style="margin-top:16px">
+    <div class="formula eq" style="font-size:.78em;padding:8px 16px">Float: \( CA'(E) + KA(E) = 0 \) — the currency \(E\) clears the balance of payments, reserves frozen</div>
+    <div class="formula eq" style="font-size:.78em;padding:8px 16px">Peg: \( R_X = R_{X,-1} + \frac{CA' + KA}{E\cdot xr} \) — the reserves absorb; exhausted → devalue by 15 % or float</div>
+  </div>
+  <p class="small muted" style="margin-top:.6em">\(E\): price of one euro in the new currency (up = depreciation). Against the rest of the world the rate is \(E\cdot xr\): the country chooses only \(E\). Only in the Finance model: an exit needs capital flows and a floating rate.</p>
+</section>
+
+<section>
+  <div class="kicker">C · Leaving the union</div>
+  <h2>Balance sheets on the day of the exit</h2>
+  <div class="cols c64" style="gap:22px">
+    <div>
+      <ul class="small">
+        <li><strong>Converted 1 for 1</strong>: cash, deposits, loans and all public debt — including the bills held by the rest of the world. No wealth effect on the day.</li>
+        <li><strong>Stays in foreign currency</strong>: households’ foreign bills. A depreciation therefore improves the country’s net external position — the rest of the world bears the loss.</li>
+        <li><strong>The new central bank</strong> takes over the cash and the banks’ advances, and a share of the union’s reserves by size: \(R_X = R\cdot Y^*_X/\Sigma Y^*\).</li>
+        <li><strong>The union’s central bank keeps</strong> the country’s bills it held, now in the new currency: \(B^U_{cb}\).</li>
+      </ul>
+      <div class="formula eq" style="font-size:.82em;margin-top:.4em;padding:5px 16px">\( T2 = A + xr\cdot R_X - H \)</div>
+      <p class="xs muted" style="margin:.1em 0 0">TARGET balance, in euros: \(T2 &gt; 0\) when the country’s central bank owes the union.</p>
+    </div>
+    <div class="keyidea">
+      <span class="qtag">Who pays for the past?</span>
+      <p class="small" style="margin:.2em 0">At the reference, \(T2 = -B^U_{cb}\): the union owes the country exactly what it keeps of its bills. The union’s net claim on the leaver equals the leaver’s <strong>cumulative balance-of-payments deficit</strong> beyond its share: zero at the reference, <strong>4.9 % of GDP</strong> after a deposit run of 3 points of wealth while still a member.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">C · Leaving the union</div>
+  <h2>What an exit buys, what it costs</h2>
+  <table class="tbl num">
+    <tr><th style="width:32%">France, Finance model, out from year 2</th><th>What happens</th></tr>
+    <tr><td>Own rate cut by 1 pt, floating</td><td>Depreciation of <strong>11 %</strong>, inflation <strong>+2.6 pt</strong>; GDP <strong>−2.3 %</strong> the first year (the import bill rises before volumes react), then <strong>+1.4 %</strong></td></tr>
+    <tr><td>Public demand +5 % for good, floating</td><td>The currency slides, 2 % then 11 % over four years; inflation stays 0.8–1.0 pt higher</td></tr>
+    <tr><td>Public demand +5 % for good, pegged</td><td>The reserves drain: 90, 78, 64, 47, 29 % of the share received</td></tr>
+    <tr><td>Devaluation of 10 %, pegged</td><td>Inflation <strong>+2.4 pt</strong>; the reserves refill</td></tr>
+    <tr><td>Depreciation of 10 % against the euro</td><td>About <strong>+3 pt</strong> of inflation that year: <em>all</em> imports now go through the exchange rate</td></tr>
+  </table>
+  <div class="keyidea" style="margin-top:12px"><p class="small" style="margin:0">An external devaluation replaces the internal devaluation of class 6 — fast where wage restraint is slow, but paid in imported inflation, and with only its own share of the union’s reserves behind a peg.</p></div>
+</section>
+
+<section>
+  <div class="kicker">C · Leaving the union</div>
+  <h2>What the others can do</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>The administrator: shocks on the leaver only</h3>
+      <ul class="small chk">
+        <li><strong>Confidence</strong> of its households: −3 % → GDP −1.3 %.</li>
+        <li><strong>Sale of its bills by the rest of the world</strong>: −20 % for a year → depreciation of 20 %, inflation +4.7 pt.</li>
+        <li><strong>Deposit run</strong> into foreign bills the year of the announcement — paid out of the union’s common reserves: 1 point of wealth costs the union 12 % of its stock.</li>
+      </ul>
+    </div>
+    <div class="card vote">
+      <h3>The council on retaliation</h3>
+      <p class="small">Held before the decisions of the exit year; only the remaining members vote; the outcome is the <strong>median</strong>.</p>
+      <ul class="small chk">
+        <li><strong>Tariff</strong> on its exports: 0, 5, 10 or 20 %. At 10 %: its GDP −1.9 %, the union’s reserves rise.</li>
+        <li><strong>Yearly sale</strong> of its bills held by the union’s central bank: 0, 25, 50 or 100 %. Half: depreciation of 12 %, rate +0.2 pt. Buying them back spares the rate, not the currency.</li>
+        <li><strong>TARGET</strong>: immediate settlement, if its central bank owes the union.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="xs muted" style="margin-top:.4em">The leaver can answer: a tariff on the union’s goods (0–20 %) gains revenue and some GDP (+0.8 % at 10 %), but its currency appreciates; the union loses about 0.6 % of GDP.</p>
+</section>
+
+<section>
+  <span class="qtag">Check</span>
+  <h2>A country has left the union and floats. Its currency loses 10 % against the euro. Why does its inflation rise more than it did for the union after a 10 % devaluation?</h2>
+  <div class="quiz" data-answer="1" data-fb="Inside the union, only imports from the rest of the world went through the exchange rate (about half of all imports). Out of the union, imports from the former partners do too: about 3 pt of inflation that year instead of about 1.5.">
+    <button>Its central bank has fewer reserves</button><button>Its imports from the union now go through the exchange rate too</button><button>Its public debt is now in foreign currency</button><button>The union retaliates with a tariff</button>
+  </div>
+  <div class="fb"></div>
+</section>
+
+<section>
+  <div class="kicker">Today’s session</div>
+  <h2>How the session unfolds</h2>
+  <div class="cols">
+    <div>
+      <h3>The Finance model, three options on</h3>
+      <ul class="small chk">
+        <li>Tariffs, modest and wealthy households, leaving the union. Climate: off.</li>
+        <li>Votes at the council: the central bank’s rate and the common external tariff every year; a reserves or currency crisis when one arises; a council on retaliation if a member leaves.</li>
+        <li>Each decision comes with its justification: <em>who gains and who pays inside my country, what does it do to my partners, and what will they do in return?</em></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Before you leave the union</h3>
+      <ul class="small chk">
+        <li>Which shock are you trying to escape, and would a currency of your own absorb it?</li>
+        <li>Float or peg — and with which reserves?</li>
+        <li>What will the council vote — and what can you offer on the forum, or by telegram, to soften it?</li>
+        <li>It is irreversible.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/math/math.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+<script>const C = {ink:'#1b2437',muted:'#5b6475',gold:'#c29d2c',navy:'#14213d',gain:'#1f8a70',loss:'#c8453b',blue:'#2f5d9e',line:'#e6e2d6'};
+Chart.defaults.font.family='Inter, system-ui, sans-serif';
+Chart.defaults.font.size=14;
+Chart.defaults.color=C.muted;
+Chart.defaults.plugins.legend.labels.boxWidth=14;
+const grid={color:'#ece9e0'};
+const charts={};
+
+/* ---------- engine magnitudes (OPEN-MU, France, deviations from the reference) ---------- */
+const Y4=['year 1','year 2','year 3','year 4'], Y5=['year 1','year 2','year 3','year 4','year 5'];
+const CET={gdp:[-0.62,-0.58,-0.54,-0.50],pb:[1.17,1.18,1.20,1.21],tb:[1.06,1.10,1.12,1.15],gdpW:[-2.03,-1.90,-1.77,-1.65],tbW:[0.27,0.38,0.47,0.56]};
+const HH={ben:[0.95,0.85,0.76,0.68,0.61],tax:[0.64,0.61,0.58,0.55,0.52],pub:[1.17,1.03,0.91,0.81,0.71]};
+const opt={maintainAspectRatio:false,animation:{duration:400},plugins:{legend:{position:'top',align:'start'}},scales:{x:{grid:{display:false}},y:{grid}}};
+function line(label,data,color,dash){return {label,data,borderColor:color,backgroundColor:color,borderDash:dash||[],tension:.25,borderWidth:2.6,pointRadius:3};}
+function build(k,el){
+  if(k==='cet') return new Chart(el,{type:'line',data:{labels:Y4,datasets:[
+    line('GDP (%)',CET.gdp,C.blue),line('Public balance (pt)',CET.pb,C.gold),line('Trade balance (pt)',CET.tb,C.gain),
+    line('GDP, with retaliation (%)',CET.gdpW,C.blue,[6,4]),line('Trade balance, with retaliation (pt)',CET.tbW,C.gain,[6,4])]},
+    options:Object.assign({},opt,{scales:{x:{grid:{display:false}},y:{grid,title:{display:true,text:'deviation from the reference'}}}})});
+  if(k==='hh') return new Chart(el,{type:'line',data:{labels:Y5,datasets:[
+    line('Public demand',HH.pub,C.navy),line('Benefits',HH.ben,C.gain),line('Income-tax cut',HH.tax,C.gold)]},
+    options:Object.assign({},opt,{scales:{x:{grid:{display:false}},y:{grid,min:0,title:{display:true,text:'GDP, % vs the reference'}}}})});
+}
+function initCharts(slide){
+  if(!slide) return;
+  slide.querySelectorAll('canvas[data-chart]').forEach(cv=>{const k=cv.dataset.chart; if(charts[k]) return; charts[k]=build(k,cv);});
+}
+
+/* ---------- quizzes ---------- */
+document.querySelectorAll('.quiz').forEach(q=>{
+  const ans=+q.dataset.answer, fb=q.nextElementSibling;
+  q.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>{
+    q.querySelectorAll('button').forEach((bb,j)=>{bb.classList.remove('right','wrong'); if(j===ans) bb.classList.add('right'); else if(j===i) bb.classList.add('wrong');});
+    fb.textContent=(i===ans?'✓ Correct. ':'Not quite. ')+q.dataset.fb;
+  }));
+});
+
+/* ---------- Reveal ---------- */
+Reveal.initialize({hash:true,slideNumber:'c/t',progress:true,center:false,transition:'slide',backgroundTransition:'fade',width:1280,height:720,margin:0.04,
+  katex:{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}],ignoredTags:['script','noscript','style','textarea','pre','code']},
+  plugins:[RevealMath.KaTeX,RevealNotes]}).then(()=>initCharts(Reveal.getCurrentSlide()));
+Reveal.on('slidechanged',e=>initCharts(e.currentSlide));
+</script>
+</body>
+</html>
